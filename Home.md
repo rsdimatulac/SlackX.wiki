@@ -13,3 +13,6 @@ API routes will be used by the frontend for accessing the database from the back
 
 ## [Frontend Routes](https://github.com/rsdimatulac/SlackX/wiki/Frontend-Routes)
 Routes that return a page that the user can interact with.
+
+## [User Stories](https://github.com/rsdimatulac/SlackX/wiki/User-Stories)
+User Stories are an explanation of a feature from the perspective of the user using the application.
