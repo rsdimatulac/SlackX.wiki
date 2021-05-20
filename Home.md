@@ -1,6 +1,6 @@
 # Welcome to the SlackX Wiki!
 
-_SlackX_, a pixel perfect [Slack](https://slack.com/) clone, is a single page application built on React/Redux that allows users to host and rent homes. Users can view browse, create, and cancel bookings on their profile page.
+_SlackX_, a pixel perfect [Slack](https://slack.com/) clone, is a single page communication platform that allows users to share messages in public and private channels.
 
 ## [Feature List](https://github.com/rsdimatulac/SlackX/wiki/Feature-List)
 List of features needed for the minimum viable product(MVP).
