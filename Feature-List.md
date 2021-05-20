@@ -1,4 +1,4 @@
-# MVP List
+# Feature List
 _SlackX_, a pixel perfect [Slack](https://slack.com/) clone, is a single page communication platform that allows users to share messages in public and private channels.
 
 ## 1. User Authentication
