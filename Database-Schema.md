@@ -45,8 +45,8 @@
 | `created_at`  | datetime  | not null                       |
 | `updated_at`  | datetime  | not null                       |
 
-* `user_id` references `users(id)`
-* `channel_id` references `channels(id)`
+- `user_id` references `users(id)`
+- `channel_id` references `channels(id)`
 - A `message` **belongsTo** a `user`
 - A `message` **belongsTo** a `channel`
 
@@ -61,6 +61,6 @@
 | `created_at`   | datetime  | not null                       |
 | `updated_at`   | datetime  | not null                       |
 
-* `user_id` references `users(id)`
-* `channel_id` references `channels(id)`
+- `user_id` references `users(id)`
+- `channel_id` references `channels(id)`
 
