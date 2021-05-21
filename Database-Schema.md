@@ -1,3 +1,5 @@
+[[/images/SlackX.png|Database Schema]]
+
 # **Database Schema**
 
 ### `users`
