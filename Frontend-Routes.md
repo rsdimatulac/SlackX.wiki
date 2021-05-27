@@ -9,6 +9,7 @@
 ## About
 ### `/about`
 - Returns the `About` page
+- Meet the team
 
 ## Channels or Direct Messages
 ### `/users/:userId/:channelId`
