@@ -6,9 +6,14 @@
 - Returns the `Splash` landing page
 - Sign-up and Login Forms will be modals
 
+## About
+### `/about`
+- Returns the `About` page
+
 ## Channels or Direct Messages
 ### `/users/:userId/:channelId`
 - Returns the `Channels` page
+- Create channel forms, direct message forms, and search will be modals
 
 ## User Profile
 ### `/users/:userId/:channelId/profile`
