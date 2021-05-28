@@ -17,5 +17,4 @@
 - Create channel forms, direct message forms, and search will be modals
 
 ## User Profile
-### `/users/:userId/:channelId/profile`
-- Returns the `User Profile` sidebar
+- Returns the `User Profile` modal
