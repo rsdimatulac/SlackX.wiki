@@ -11,7 +11,6 @@ _SlackX_, a pixel perfect [Slack](https://slack.com/) clone, is a single page co
 
 ## 3. Channels
 - Logged in users can create new channels.
-- Logged in users can invite other users to channels.
 - Logged in users can view a list of channels on the sidebar to which they have access.
 
 ## 4. Direct Messages
