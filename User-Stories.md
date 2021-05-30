@@ -69,9 +69,8 @@
 
 ### User Profile
 - As a logged in user, I want to be able to view my profile.
-  - When I'm on the profile sidebar:
+  - When I'm on the profile modal:
     - I can view my profile information (name, profile photo).
+    - I can set my status either away or active.
 
-- As a logged in user, I want to be able to view other user's profile.
-  - When I'm on the profile sidebar:
-    - I can view my profile information (name, profile photo).
+
