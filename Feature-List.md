@@ -34,4 +34,5 @@ _SlackX_, a pixel perfect [Slack](https://slack.com/) clone, is a single page co
 
 ## 10. BONUS: User Profile
 - Logged in users can view their profile.
+- Logged in users can set their status (active or away).
 
