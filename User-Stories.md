@@ -54,8 +54,8 @@
 
 ## Bonus Features
 
-### Search Messages
-- As a logged in user, I want to be able to search messages.
+### Search Channels and Users
+- As a logged in user, I want to be able to search for channels, users, and be redirected when selected.
 
 ### Notifications
 - As a logged in user, I want to be able to receive notifications when a new message is sent.
