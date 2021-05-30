@@ -19,8 +19,8 @@ _SlackX_, a pixel perfect [Slack](https://slack.com/) clone, is a single page co
 ## 5. Teams or Multi-person Direct Messages
 - Logged in users can directly message multiple users.
 
-## 6. BONUS: Search Messages / Channels / Users
-- Logged in users can search channel names, users and messages by content.
+## 6. BONUS: Search Channels / Users
+- Logged in users can search channel names, users, and redirect them when selected.
 
 ## 7. BONUS: Notifications
 - Logged in users will receive a new message notification.
